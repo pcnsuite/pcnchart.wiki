@@ -19,7 +19,14 @@ In general, the code takes a mixed paradigm approach of Object-Oriented + Functi
 
 The entry to the module is `index.js` in the project root, which then calls functions in `lib/` where the bulk of the logic lives.  The `lib/` directory has two domains, `layout/` and `builder/` for generating a LayoutGraph and building XML respectively.
 
-Functions that mutate their inputs are placed in `mutations/` directories and identified by their function and file names: e.g. `function mutateAdjustLayoutForRelations(layoutGraph)` in `mutate-adjust-layout-for-relations.js`.
+Functions that mutate their inputs are placed in `mutations/` directories and identified by their function and file names:
+
+```javascript
+// lib/layout/mutations/mutate-adjust-layout-for-relations.js
+function mutateAdjustLayoutForRelations(layoutGraph) {
+  /* Mutation Logic */
+}
+```
 
 In addition to mutations is a concept of generators: functions that receive input and use it to generate output from pre-defined templates. These functions are grouped together in `generators/` directories.  They are primarily used in SVG/XML building stage to generate elements.
 
