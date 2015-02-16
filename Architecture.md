@@ -2,7 +2,7 @@ Here lies an explanation of the architecture of the PCNChart utility.
 
 ## High Level ##
 
-PCNChart exports a function which receives Data formatted according to the [PCNSpec](https://github.com/pcnsuite/pcnspec).  That data may be a JavaScript object or a string that will be parsed (using `JSON.parse`) into an object.  The return value of the function is an SVG string when run in Node.js or an SVG Element tree (SVGSVGElement) when run in the browser.
+PCNChart exports a function which receives Data formatted according to the [PCNSpec](https://github.com/pcnsuite/pcnspec).  That data may be a JavaScript object or a string that will be parsed (using `JSON.parse`) into an object.  The return value of the function is an SVG string when run in Node.js or an SVG Element tree ([SVGSVGElement](https://developer.mozilla.org/en-US/docs/Web/API/SVGSVGElement)) when run in the browser.
 
 Once the input is received and in object form, it is run through the following steps to create the output:
 
@@ -19,7 +19,7 @@ In general, the code takes a mixed paradigm approach of Object-Oriented + Functi
 
 The entry to the module is `index.js` in the project root, which then calls functions in `lib/` where the bulk of the logic lives.  The `lib/` directory has two domains, `layout/` and `builder/` for generating a LayoutGraph and building XML respectively.
 
-Functions that mutate their inputs are placed in `mutations/` directories and identified by their function and file names:
+Functions that mutate their inputs (cause side-effects) are placed in `mutations/` directories and identified by their function and file names:
 
 ```javascript
 // lib/layout/mutations/mutate-adjust-layout-for-relations.js
