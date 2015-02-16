@@ -15,7 +15,7 @@ _\*Note: PCNLint version 0.5 is the latest that can be used because it throws ex
 
 ## Code Conventions ##
 
-In general, the code takes a mixed paradigm approach of Object-Oriented + Functional when creating a Chart.  Most of the functions are pure (without side-effects) and do not mutate their input data.  PCNChart defines two object types: LayoutGraph and LayoutNode.  The data that flows through the program is either the original PCNSpec input data, an instance of LayoutGraph, or an XML builder object.
+In general, the code takes a mixed paradigm approach of Object-Oriented + Functional when creating a Chart.  Most of the functions are pure (without side-effects) and do not mutate their input data.  PCNChart defines two object types: LayoutGraph and LayoutNode.  The data that flows through the program is either the original PCNSpec input data, an instance of LayoutGraph containing LayoutNodes, or an XML builder object.
 
 The entry to the module is `index.js` in the project root, which then calls functions in `lib/` where the bulk of the logic lives.  The `lib/` directory has two domains, `layout/` and `builder/` for generating a LayoutGraph and building XML respectively.
 
