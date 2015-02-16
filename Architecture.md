@@ -11,7 +11,7 @@ Once the input is received and in object form, it is run through the following s
 3. Building an XML document of an SVG from the LayoutGraph.
 4. Conversion to String in Node.js, or parse to SVG Element in Browser
 
-_Note: PCNLint version 0.5 is the latest that can be used because it throws exceptions when input is malformed. Later versions are meant to be used as a CLI tool and output their results to STDOUT._
+_\*Note: PCNLint version 0.5 is the latest that can be used because it throws exceptions when input is malformed. Later versions are meant to be used as a CLI tool and output their results to STDOUT._
 
 ## Code Conventions ##
 
